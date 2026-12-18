@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 05:24:41",
+  "last_updated": "2026-12-18 04:50:31",
   "grants": [
     {
       "id": "canpan_193af67673",
@@ -7,7 +7,7 @@
       "url": "https://fields.canpan.info/grant/detail/2538",
       "source": "CANPAN",
       "organization": "ハウジングアンドコミュニティ財団",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "住まいとコミュニティに関する課題に取り組む市民による自発的な地域づくり、住まいづくり活動で、地域住民が主体的に関わる次に掲げるもの。",
       "categories": "まちづくり",
       "deadline": "2027-01-12",
@@ -27,12 +27,34 @@
       "is_new": false
     },
     {
+      "id": "canpan_ba657d96f3",
+      "name": "大和証券グループ 子ども支援団体対象 「NPO組織基盤助成 ボランティア推進プログラム」2027",
+      "url": "https://fields.canpan.info/grant/detail/2567",
+      "source": "CANPAN",
+      "organization": "ETIC.",
+      "found_date": "2026-12-18",
+      "summary": "NPO法人ETIC.と株式会社大和証券グループ本社は、子どもの支援に取り組む民間非営利団体を対象に、ボランティア推進に特化した助成プログラムの公募を開始しました。（締切：2026年1月8日（木）正午）",
+      "categories": "子どもの健全育成、NPO支援",
+      "deadline": "2027-01-06",
+      "status": "募集中",
+      "amount_text": "1件あたりの上限額：",
+      "amount_value": 50000000,
+      "relevance_score": 5,
+      "matched_keywords": [
+        "地域",
+        "NPO",
+        "プログラム"
+      ],
+      "region": "指定なし",
+      "is_new": true
+    },
+    {
       "id": "canpan_dc1412e17a",
       "name": "ファミリーマート＆むすびえ こども食堂スタート応援助成プログラム 2026年度冬期",
       "url": "https://fields.canpan.info/grant/detail/2566",
       "source": "CANPAN",
       "organization": "全国こども食堂支援センター・むすびえ",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "こども食堂を新たに立ち上げる際の準備や開設初日の運営に必要な費用を助成するプログラムです（※「ファミリーマート夢の掛け橋募金」をもとに実施）。",
       "categories": "社会教育、まちづくり、地域安全、子どもの健全育成",
       "deadline": "2026-12-28",
@@ -46,7 +68,7 @@
         "プログラム"
       ],
       "region": "指定なし",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "canpan_42d936b52d",
@@ -54,7 +76,7 @@
       "url": "https://fields.canpan.info/grant/detail/312",
       "source": "CANPAN",
       "organization": "",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "「寄贈プログラム」とは、企業からのリユースPCや周辺機器、ソフトフェアを非営利団体・ボランティア団体などの市民活動団体やNPOへと無償で寄贈し、その情報化を支援するプログラムです。",
       "categories": "すべて対象",
       "deadline": "",
@@ -76,7 +98,7 @@
       "url": "https://fields.canpan.info/grant/detail/409",
       "source": "CANPAN",
       "organization": "",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "CANPANの助成制度データベース以外にも、参考になる助成制度データベースがいくつかありますので、ご紹介いたします。（CANPAN運営事務局調べ）",
       "categories": "その他",
       "deadline": "",
@@ -98,7 +120,7 @@
       "url": "https://fields.canpan.info/grant/detail/1705",
       "source": "CANPAN",
       "organization": "公益推進協会",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "この基⾦は、様々な要因から先⾏きが⾮常に不透明で難しい時代に少⼦⾼齢化・⼈⼝減少の進んだ地域社会で、⼦どもたちによりよい・安⼼できる場と時間を提供し、地域のつながりの再⽣を⽬指して活動する市⺠団体を⽀援することを⽬的とします。",
       "categories": "子どもの健全育成、NPO支援",
       "deadline": "2027-03-18",
@@ -119,7 +141,7 @@
       "url": "https://fields.canpan.info/grant/detail/2557",
       "source": "CANPAN",
       "organization": "ふじのくに未来財団",
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "summary": "応募する事業は、以下の（１）～（３）の要件を全て満たしている必要があります。",
       "categories": "すべて対象",
       "deadline": "",
@@ -135,6 +157,27 @@
       "is_new": false
     },
     {
+      "id": "jfc_b587cdb270",
+      "name": "NPO組織基盤助成 ボランティア推進プログラム　2027",
+      "url": "https://jyosei-navi.jfc.or.jp/search/search/assist/view/Qr74D3QqNj36YO0R",
+      "source": "助成財団センター",
+      "organization": "",
+      "summary": "",
+      "categories": "",
+      "deadline": "",
+      "status": "要確認",
+      "amount_text": "",
+      "amount_value": null,
+      "found_date": "2026-12-18",
+      "relevance_score": 3,
+      "matched_keywords": [
+        "NPO",
+        "プログラム"
+      ],
+      "region": "指定なし",
+      "is_new": true
+    },
+    {
       "id": "jfc_6bc4879b89",
       "name": "2027年度(第53回)実践研究助成説明セミナー開催（パナソニック教育財団）",
       "url": "http://www.jfc.or.jp/news_grant/?p=16995",
@@ -146,7 +189,7 @@
       "status": "要確認",
       "amount_text": "",
       "amount_value": null,
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "relevance_score": 3,
       "matched_keywords": [
         "教育",
@@ -167,7 +210,7 @@
       "status": "要確認",
       "amount_text": "",
       "amount_value": null,
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "relevance_score": 3,
       "matched_keywords": [
         "NPO",
@@ -188,13 +231,13 @@
       "status": "要確認",
       "amount_text": "",
       "amount_value": null,
-      "found_date": "2026-12-17",
+      "found_date": "2026-12-18",
       "relevance_score": 2,
       "matched_keywords": [
         "NPO"
       ],
       "region": "指定なし",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
